@@ -11,3 +11,9 @@ Open `Dice_Board_Game_DRL.ipynb` in Jupyter or Colab and run all cells. The firs
 ```
 pip install gymnasium stable-baselines3
 ```
+
+## Also included
+
+- Tabular Q-Learning vs SARSA baselines
+- A reward-design experiment showing reward hacking with the brief's original reward
+- Trained agents playing the boards, a combined leaderboard, and the discussion / report answers
